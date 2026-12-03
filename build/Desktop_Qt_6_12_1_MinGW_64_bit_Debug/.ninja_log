@@ -1,0 +1,25 @@
+# ninja log v6
+1115	5120	8180142619688233	CMakeFiles/MiniCTViewer.dir/MiniCTViewer_autogen/mocs_compilation.cpp.obj	6ffa2ff30976c68
+53	439	8180180106137483	MiniCTViewer_autogen/timestamp	97c286df58d8766f
+12237	12861	8180180228065819	MiniCTViewer.exe	1559250ffdd876dc
+53	439	8180180106137483	C:/Users/ELCOT/Desktop/MiniCTViewer/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/MiniCTViewer_autogen/mocs_compilation.cpp	97c286df58d8766f
+53	439	8180180106137483	C:/Users/ELCOT/Desktop/MiniCTViewer/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/MiniCTViewer_autogen/timestamp	97c286df58d8766f
+53	439	8180180106137483	MiniCTViewer_autogen/mocs_compilation.cpp	97c286df58d8766f
+1124	4982	8180142619778144	CMakeFiles/MiniCTViewer.dir/main.cpp.obj	ba70ed1d8a32c2bd
+442	12236	8180180110129926	CMakeFiles/MiniCTViewer.dir/mainwindow.cpp.obj	d364100aa9d5991c
+40	306	8180182153828405	MiniCTViewer_autogen/timestamp	97c286df58d8766f
+40	306	8180182153828405	MiniCTViewer_autogen/mocs_compilation.cpp	97c286df58d8766f
+40	306	8180182153828405	C:/Users/ELCOT/Desktop/MiniCTViewer/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/MiniCTViewer_autogen/timestamp	97c286df58d8766f
+40	306	8180182153828405	C:/Users/ELCOT/Desktop/MiniCTViewer/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/MiniCTViewer_autogen/mocs_compilation.cpp	97c286df58d8766f
+55	354	8180183122184993	MiniCTViewer_autogen/timestamp	97c286df58d8766f
+55	354	8180183122184993	MiniCTViewer_autogen/mocs_compilation.cpp	97c286df58d8766f
+55	354	8180183122184993	C:/Users/ELCOT/Desktop/MiniCTViewer/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/MiniCTViewer_autogen/timestamp	97c286df58d8766f
+55	354	8180183122184993	C:/Users/ELCOT/Desktop/MiniCTViewer/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/MiniCTViewer_autogen/mocs_compilation.cpp	97c286df58d8766f
+356	4604	8180183125197699	CMakeFiles/MiniCTViewer.dir/mainwindow.cpp.obj	d364100aa9d5991c
+4604	5045	8180183167605755	MiniCTViewer.exe	1559250ffdd876dc
+47	285	8180187461407573	MiniCTViewer_autogen/timestamp	97c286df58d8766f
+47	285	8180187461407573	MiniCTViewer_autogen/mocs_compilation.cpp	97c286df58d8766f
+47	285	8180187461407573	C:/Users/ELCOT/Desktop/MiniCTViewer/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/MiniCTViewer_autogen/timestamp	97c286df58d8766f
+47	285	8180187461407573	C:/Users/ELCOT/Desktop/MiniCTViewer/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/MiniCTViewer_autogen/mocs_compilation.cpp	97c286df58d8766f
+287	4081	8180187463807130	CMakeFiles/MiniCTViewer.dir/mainwindow.cpp.obj	d364100aa9d5991c
+4081	4314	8180187501755404	MiniCTViewer.exe	1559250ffdd876dc
