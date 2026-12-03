@@ -1,0 +1,11 @@
+# Build files
+build/
+cmake-build-*/
+
+# Qt Creator local settings
+.qtcreator/
+*.user
+*.user.*
+
+# Windows files
+Thumbs.db
